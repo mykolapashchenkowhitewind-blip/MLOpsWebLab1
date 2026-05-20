@@ -1,0 +1,5 @@
+outs:
+- md5: ca78997e423a73388cbd440155834f9d
+  size: 5914281
+  hash: md5
+  path: pipeline.pkl
